@@ -1,0 +1,64 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #e78f8f;
+  margin: 0;
+}
+
+.todolist {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 100px 4px 100px rgba(0, 0, 0, 0.1);
+  width: 300px;
+}
+
+.input {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+#task {
+  flex: 1;
+  padding: 8px;
+  font-size: 14px;
+}
+
+#submitbtn {
+  padding: 8px 12px;
+  margin-left: 5px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+#submitbtn:hover{
+    background-color: gray;
+}
+#taskList {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #eaeaea;
+  padding: 8px;
+  margin: 5px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 5px;
+}
+
+button.delete {
+  background: red;
+  border: none;
+  color: white;
+  padding: 5px 8px;
+  cursor: pointer;
+  border-radius: 5px;
+}
